@@ -20,7 +20,6 @@ AB_OTA_PARTITIONS += \
     oplus_sec \
     pdp \
     pdp_cdb \
-    pvmfw \
     qupfw \
     shrm \
     soccp_dcd \
