@@ -1972,6 +1972,7 @@ cc_prebuilt_library_shared {
                 "libhwconfigurationutil",
                 "libchilog",
                 "libcutils",
+                "libextensionlayer",
                 "liblog",
                 "libc",
                 "libm",
@@ -5024,9 +5025,8 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libsync",
                 "libfastcvopt",
-                "libscveObjectTracker",
-                "libproj_sot",
                 "com.qti.stats.common",
+                "com.qti.stats.sotr",
                 "libz",
                 "libc++",
                 "libc",
@@ -6310,6 +6310,7 @@ cc_prebuilt_library_shared {
                 "libosensenativeproxy_client",
                 "com.qti.chi.override",
                 "libchilog",
+                "libextensionlayer",
                 "libz",
                 "libc",
                 "libm",
@@ -6355,6 +6356,7 @@ cc_prebuilt_library_shared {
                 "libosensenativeproxy_client",
                 "com.qti.chi.override",
                 "libchilog",
+                "libextensionlayer",
                 "libz",
                 "libc",
                 "libm",
@@ -7191,6 +7193,48 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "com.qti.stats.sotr",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/com.qti.stats.sotr.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libsync",
+                "libutils",
+                "libcamxcoreutils",
+                "libcommonchiutils",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "libcamera_metadata",
+                "libcamxcommonutils",
+                "libcamxods",
+                "libcamxsettingsmanager",
+                "libqti_vndfwk_detect",
+                "libcdsprpc",
+                "libfastcvopt",
+                "libbitmlenginev2",
+                "libopencv",
+                "libm",
+                "libc",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "com.qualcomm.mcx.distortionmapper",
     owner: "oneplus",
     strip: {
@@ -7579,6 +7623,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.camera_rfi-V1-service-impl",
                 "libcam.odnn.interface",
                 "libopluscameraframeboost",
+                "liboplus_lightsensorprovider",
                 "libeva",
                 "libsynx",
                 "libolc_vnd",
@@ -11796,6 +11841,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.camera.aon-service-impl",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorbridge",
+                "liboplus_lightsensorprovider",
                 "libbinder_ndk",
                 "vendor.oplus.hardware.charger-V5-ndk",
                 "liboutils",
@@ -12003,7 +12049,6 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libselinux",
                 "libexif-jpeg-aps",
-                "libextendfile",
                 "libalog",
                 "libc++",
                 "libc",
@@ -15082,6 +15127,39 @@ cc_prebuilt_library_shared {
                 "libm",
                 "liblog",
                 "libMNN",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "liboplus_lightsensorprovider",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/liboplus_lightsensorprovider.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libutils",
+                "libbinder_ndk",
+                "libhwconfigurationutil",
+                "libui",
+                "liblog",
+                "libcutils",
+                "libsensorbridge",
+                "android.hardware.camera.provider-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
             ],
         },
     },

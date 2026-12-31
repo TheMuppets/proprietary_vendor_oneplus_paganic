@@ -531,6 +531,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/paganic/proprietary/odm/etc/camera/livephoto_coverenhancer/models/RRDBNet_sm8750.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/livephoto_coverenhancer/models/RRDBNet_sm8750.bin \
     vendor/oneplus/paganic/proprietary/odm/etc/camera/main_inv_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/main_inv_mapxy_33x25.bin \
     vendor/oneplus/paganic/proprietary/odm/etc/camera/main_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/main_mapxy_33x25.bin \
+    vendor/oneplus/paganic/proprietary/odm/etc/camera/media_profiles.xml:$(TARGET_COPY_OUT_ODM)/etc/camera/media_profiles.xml \
     vendor/oneplus/paganic/proprietary/odm/etc/camera/meishe_lut/800t_blues.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_blues.bin \
     vendor/oneplus/paganic/proprietary/odm/etc/camera/meishe_lut/800t_hdr.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_hdr.bin \
     vendor/oneplus/paganic/proprietary/odm/etc/camera/meishe_lut/800t_sdr.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/800t_sdr.bin \
@@ -1196,6 +1197,7 @@ PRODUCT_PACKAGES += \
     com.qti.qseeutils \
     com.qti.settings.sm8750 \
     com.qti.stats.common \
+    com.qti.stats.sotr \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.nonlinearmapper \
@@ -1448,6 +1450,7 @@ PRODUCT_PACKAGES += \
     libocce3a \
     libocompression \
     liboplus_audiox \
+    liboplus_lightsensorprovider \
     liboplusdfx \
     libopluspdparam \
     liboprec_audrec \
